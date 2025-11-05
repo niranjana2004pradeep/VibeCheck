@@ -1,0 +1,71 @@
+
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background: linear-gradient(to right, #a8e063, #56ab2f);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  padding: 20px;
+}
+
+.content-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+  margin-top: 20px;
+}
+
+textarea, .result {
+  flex: 1;
+  padding: 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  min-height: 200px;
+}
+
+textarea {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+}
+
+button {
+  background-color: #f9a825; /* A contrasting yellow/gold */
+  color: #333;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #fbc02d;
+}
+
+.result {
+  background-color: rgba(232, 245, 233, 0.9); /* Light green background */
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.result h2 {
+  margin-top: 0;
+  color: #1b5e20; /* Darker green for the heading */
+}
